@@ -1,6 +1,6 @@
 # Opryse
 
-The website and Windows program for Opryse, an iPhone app that helps you find jobs and keep track of them.
+The website and the Windows and Mac programs for Opryse, an iPhone app that helps you find jobs and keep track of them.
 
 - [Get started](https://beingprince.github.io/opryse/)
 - [Support](https://beingprince.github.io/opryse/support.html)
